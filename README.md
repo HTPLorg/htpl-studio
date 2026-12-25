@@ -13,7 +13,7 @@ search, resume and level projects tied to the six templates.
 
 Maintainer: Harshvardhan Chopra (@hvcrealm)
 Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm)
-Licence: MITNC-1.0, source-available, not OSI Open Source.
+Licence: HTPL Studio License 1.0. HTPL Studio is proprietary software, not open source and not source-available. See LICENSE. The HTPL programming language remains under MITNC-1.0.
 CodeMirror 6 and xterm.js are MIT licensed; see THIRD-PARTY-NOTICES.md.
 
 ## Learn folders

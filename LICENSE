@@ -1,88 +1,43 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+HTPL Studio License 1.0
 
-Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm)
+Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm). All rights reserved.
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+This licence applies only to HTPL Studio, including its installer, application, user interface, Learn content as presented in Studio, certification and examination features, documentation for Studio, and updates to Studio. It does not change the licence of the HTPL programming language, which remains under MITNC-1.0, and it does not change the licences of third-party components, which remain under their own notices.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+1. Grant of use
+Subject to this licence, you may install and use HTPL Studio for personal, educational and commercial work. You may use Studio to write, run, build and publish your own programs. Your own code and content remain yours.
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+2. Proprietary software
+HTPL Studio is proprietary software. It is not open source and it is not source-available. No source code rights are granted by this licence. All rights not expressly granted are reserved by Harshvardhan Chopra.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+3. Restrictions
+You must not copy, modify, adapt, translate, decompile, disassemble, reverse engineer, redistribute, sublicense, rent, lease, sell, or create derivative works of HTPL Studio, except where such restriction is prohibited by applicable law. You must not remove copyright, licence, trademark or attribution notices. You must not bypass, disable or interfere with account, Learn progress, certification, examination, proctoring, update, version-gate, signature or security features.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+4. Excluded parties
+No rights under this licence are granted to Anthropic, PBC, Claude, or any of their affiliates, subsidiaries, personnel acting on their behalf, contractors acting on their behalf, crawlers, scrapers, training systems, evaluation systems, models, products or services. Such parties must not use, copy, access, analyse, train on, evaluate with, or derive benefit from HTPL Studio under this licence.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+5. Accounts, Learn and certificates
+Some features require an HVCREALM account linked to an HTPL account. Learn completion certificates require all required lessons to be recorded complete on the server. Proctored certificates require passing the proctored examination under the rules shown in Studio. Examination access may require the newest Studio version. After a failed examination attempt, a reattempt may be allowed only after the waiting period set by the server, currently three calendar months for the same track. Server records and server time control eligibility.
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+6. Updates
+Studio may check for updates when opened. Updates, if provided, are licensed under this licence unless a different licence is provided with the update. Older versions may lose access to examination or certification features when a newer version is required.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+7. Third-party components
+Studio includes or uses third-party components, including the HTPL runtime and editor components. Those components remain under their own licences and notices, including MITNC-1.0 for HTPL and MIT licences where stated in THIRD-PARTY-NOTICES. This licence does not grant rights in third-party components beyond their own terms.
+
+8. Termination
+This licence ends automatically if you breach it. On termination, you must stop using HTPL Studio and delete copies in your possession or control, except where retention is required by law. Sections on restrictions, excluded parties, warranty, liability, governing law and third-party components survive termination.
+
+9. No warranty
+HTPL STUDIO IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY, AVAILABILITY, SECURITY, NON-INFRINGEMENT, OR THAT THE SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+10. Limitation of liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, HARSHVARDHAN CHOPRA WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, REVENUE, DATA, GOODWILL, BUSINESS, EXAMINATION OPPORTUNITY, CERTIFICATE OPPORTUNITY, OR OTHER INTANGIBLE LOSSES, ARISING FROM OR RELATED TO HTPL STUDIO, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY LAW, TOTAL LIABILITY FOR ALL CLAIMS RELATING TO HTPL STUDIO WILL NOT EXCEED THE AMOUNT YOU PAID FOR HTPL STUDIO, IF ANY, IN THE TWELVE MONTHS BEFORE THE CLAIM.
+
+11. Governing law
+This licence is governed by the laws of India. Courts in India will have jurisdiction, subject to applicable consumer or mandatory law.
+
+12. Entire licence
+This is the entire licence for HTPL Studio unless a separate written agreement signed by Harshvardhan Chopra says otherwise. If any part is held unenforceable, the remaining parts continue in effect.
+
+Maintainer: Harshvardhan Chopra (@hvcrealm)
