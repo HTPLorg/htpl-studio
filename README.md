@@ -1,74 +1,126 @@
-# HTPL Studio
+# HTPL Studio 1.1.1
 
-HTPL Studio is the lightweight IDE for HTPL, the Hyper Text Programming Language. Learn, write, run, preview and debug HTPL in one place.
+The lightweight code editor and IDE made for HTPL. Write, organise and
+run HTPL code in one place: workspace, file tree, editor with syntax
+highlighting and intelligent autocomplete from the HTPL language
+server, live errors, one-click Run, Build, Check, Test and Prove,
+built-in terminal, visual debugger, Git integration, gadget manager,
+project templates, live preview, Chronicle futures visualiser,
+offline documentation and an interactive Learn system with 41 lessons
+(beginner, intermediate and expert): predict the output, fill in the
+blank, gradual hints, runnable exercises checked by real output,
+search, resume and level projects tied to the six templates.
 
-![HTPL Studio welcome](screenshots/welcome.png)
+Maintainer: Harshvardhan Chopra (@hvcrealm)
+Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm)
+Licence: MITNC-1.0, source-available, not OSI Open Source.
+CodeMirror 6 and xterm.js are MIT licensed; see THIRD-PARTY-NOTICES.md.
 
-## Download HTPL Studio 1.1.1
+## Learn folders
 
-The HTPL v1.2.0 runtime is bundled, so Run, Preview, the debugger, Learn exercises and gadgets work without a separate HTPL install. Verify your download against the SHA-256 below, or against [SHA256SUMS.txt](https://github.com/HTPLorg/htpl-studio/releases/download/v1.1.1/SHA256SUMS.txt) in the release.
+Learn exercises, examples and playground files save automatically in
+`Documents/HTPL Studio/Learn`, so Run Exercise and Check Exercise work
+without opening a folder first. Untitled files and a first run with
+nothing open use `Documents/HTPL Studio/Scratch`. Learn level projects
+are created in `Documents/HTPL Studio/Projects`, or in the folder you
+already have open. On Windows this is under your user Documents folder;
+on macOS and Linux it is under `~/Documents`.
 
-| Platform | Download | SHA-256 |
-| --- | --- | --- |
-| Windows x64 installer | [HTPL-Studio-1.1.1-Setup.exe](https://github.com/HTPLorg/htpl-studio/releases/download/v1.1.1/HTPL-Studio-1.1.1-Setup.exe) | `e7fd6903ef5d3787024494a4ef01f7a895f469ec6c4b2b0192f156fd9bfe4902` |
-| Linux x86_64 tarball | [htpl-studio-1.1.1-linux-x64.tar.gz](https://github.com/HTPLorg/htpl-studio/releases/download/v1.1.1/htpl-studio-1.1.1-linux-x64.tar.gz) | `cc963c11fc8cb30a3af090117ef87d19c59d4efdbc86e7e70fa20cd41cd2fc07` |
-| Debian / Ubuntu package | [htpl-studio_1.1.1_amd64.deb](https://github.com/HTPLorg/htpl-studio/releases/download/v1.1.1/htpl-studio_1.1.1_amd64.deb) | `fb46f11f54d10ae3feff4fc7775c391de60563773fb56b9fdd9c2d2160d0c1a3` |
-| macOS arm64 disk image | [htpl-studio-1.1.1-macos-arm64.dmg](https://github.com/HTPLorg/htpl-studio/releases/download/v1.1.1/htpl-studio-1.1.1-macos-arm64.dmg) | `828975744837a0c41d6910c7f9e6a791ff37d6b35190176c4337275024528363` |
-| macOS arm64 zip | [htpl-studio-1.1.1-macos-arm64.zip](https://github.com/HTPLorg/htpl-studio/releases/download/v1.1.1/htpl-studio-1.1.1-macos-arm64.zip) | `5e3fe908252bcf0446e86f6a421ba962c263018bbb7ec7c30b7d0b01e459735e` |
+Learn respects the language you pick. English shows English side panel
+text only. Hindi shows Hindi titles, notes, buttons and feedback, with
+code and technical terms left as they are. Lessons use ordered step
+cards for reading, trying, predicting, filling blanks, fixing bugs,
+debugging and the exercise, with progress, gradual hints and one clear
+next action.
 
-All files are also on the [v1.1.1 release page](https://github.com/HTPLorg/htpl-studio/releases/tag/v1.1.1).
+## Editor
 
-## Install
+The editor includes HTPL syntax highlighting with interpolation colour,
+snippet and builtin autocomplete, hover help for tags, builtins and
+declared names, inline diagnostics with a Problems panel, a clickable
+minimap, clickable file and symbol breadcrumbs, find and replace,
+multi-cursor, bracket matching and jump, code folding, format on save,
+dirty tab indicators with a Save, Discard or Cancel close dialog,
+unsaved recovery, zoom and font size controls, and a helpful welcome
+screen.
 
-- Windows: run the installer. It is per user and needs no administrator rights. Needs 64-bit Windows 10 or 11 with the Microsoft Edge WebView2 runtime, preinstalled on current Windows.
-- Linux: extract the tarball and run `./htpl-studio`, or install the `.deb` package. Needs 64-bit Linux with WebKitGTK 4.1 and GTK 3 (on Debian and Ubuntu: `libwebkit2gtk-4.1-0`).
-- macOS: open the `.dmg` and drag HTPL Studio.app into Applications. For arm64 Macs running macOS 11 or newer.
+Generate Comment is local and offline. Select code, or put the cursor
+in a block, then use Edit, Generate Comment, the command palette, the
+editor right-click menu, or Ctrl+Alt+C. Studio shows a preview you can
+edit, inserts a comment above the code and an end comment below it,
+keeps your original code unchanged, and one Undo removes the comments.
+No network or AI service is used. English mode writes an English
+comment and Hindi mode writes a Hindi comment.
 
-## Unsigned builds
+## Run on Linux
 
-These builds are not code signed with a paid developer certificate yet. Windows SmartScreen may warn on first run: choose More info, then Run anyway. The macOS build is ad-hoc signed only and not notarised, so Gatekeeper will warn that the developer cannot be verified: right-click HTPL Studio.app, choose Open, then Open again, or use System Settings, Privacy and Security, Open Anyway on newer macOS. Only do this if the SHA-256 of your download matches the table above.
+Download `htpl-studio-1.1.1-linux-x64.tar.gz`, extract it, then run it, or install `htpl-studio_1.1.1_amd64.deb` on Debian and Ubuntu:
 
-## What is inside
+```sh
+cd htpl-studio-1.1.1-linux-x64
+./htpl-studio
+```
 
-- Familiar IDE layout with explorer, tabs, breadcrumbs, minimap, command palette and status bar
-- Syntax highlighting, autocomplete, diagnostics, hover, go to definition and formatting
-- Run, build, check, test, prove, profile and coverage with clickable errors
-- Integrated terminal and live preview
-- Debugger with breakpoints, stepping, variables, watch and call stack
-- Git status, diff, staging, commit, branches, history and blame
-- Gadget manager and six project templates
-- HTPL Learn inside Studio: 41 interactive lessons from beginner to expert, with predict-the-output questions, fill-in-the-blank checks, gradual hints, runnable exercises checked by real output, search, resume and level projects
-- Sign in with HVCREALM, Learn progress sync, completion and proctored exam certificates with QR verification
-- English and Hindi interface, themes, settings and offline docs
+Requirements: 64-bit Linux with WebKitGTK 4.1 and GTK 3 runtime
+libraries (on Debian and Ubuntu: `libwebkit2gtk-4.1-0`). The bundled
+`htpl` binary sits beside the Studio binary; Studio uses it by
+default and can be pointed at a system HTPL in Settings.
+Optional install: `./install.sh` copies Studio to
+`~/.local/share/htpl-studio` and adds a desktop entry.
 
-![HTPL Learn](screenshots/learn.png)
-![HTPL Studio editor](screenshots/editor.png)
-![HTPL certificate](screenshots/certificate.png)
+## Run on Windows
 
-## Certificates
+Download `HTPL-Studio-1.1.1-Setup.exe` and run it. The installer is
+per user and needs no administrator rights. Requirements: 64-bit
+Windows 10 or 11 with the Microsoft Edge WebView2 runtime
+(preinstalled on current Windows). The build is unsigned, so
+SmartScreen may warn on first run; choose More info, then Run
+anyway, only if the SHA-256 in SHA256SUMS.txt matches your download.
 
-The completion certificate is issued only after all 41 HTPL Learn lessons are recorded complete. The proctored certificate is issued only after passing the proctored exam. Every certificate carries a QR code that opens its public verification page.
+## Run on macOS
+
+Download `htpl-studio-1.1.1-macos-arm64.dmg`, open it and drag
+HTPL Studio.app into Applications. For arm64 Macs running macOS 11
+or newer. This build is ad-hoc signed only and not notarised, so
+Gatekeeper will warn that the developer cannot be verified:
+right-click HTPL Studio.app, choose Open, then Open again, or use
+System Settings, Privacy and Security, Open Anyway on newer macOS.
+Only do this if the SHA-256 matches SHA256SUMS.txt.
+
+## Browser demo
+
+Open `ui/studio.html` through any static file server to try the
+interface with the sample workspace in memory. The demo is labelled
+as a demo, touches no real files, and simulates processes and
+language help. The native shell is the real product.
+
+## Updates
+
+Studio can read a `version.json` manifest and tell you when a newer
+version exists. It never downloads or installs an update silently.
+Set the manifest URL in Settings; `version.json` in this package is
+the manifest to publish.
 
 ## Honest limits
 
-- No DAP debugger adapter yet; debugging uses HTPL trace and journal hooks inside Studio.
-- No extension API, remote development or AI assistant panel yet.
-- The gadget manager shows the real registry catalogue, which is young; it never pads the list.
-- Unsigned builds warn in SmartScreen and Gatekeeper. Verify the SHA-256 before running.
-- Interface localisation covers the main chrome in English and Hindi; deeper panel text is still English.
-- Studio never downloads or installs an update silently; it only tells you when a newer version exists.
+- No DAP debugger adapter yet; debugging uses HTPL trace and journal
+  hooks inside Studio.
+- No extension API or remote development yet. Generate Comment is
+  local rule based analysis, not an AI assistant.
+- The gadget manager shows the real registry catalogue, which is
+  young; it never pads the list.
+- Unsigned builds warn in SmartScreen and Gatekeeper.
+- Learn activity answer options can still contain English lesson
+  sentences in Hindi mode. Hindi titles, notes, buttons, questions
+  and feedback are shown in Hindi.
 
-## Links
+## HTPL Auth address
 
-- HTPL: https://htpl.hvcrealm.com
-- HTPL on GitHub: https://github.com/HTPLorg/htpl
-- Halo UI: https://haloui.pages.dev
-- Gadget registry: https://registry.htpl.hvcrealm.com
-
-## Maintainer
-
-Harshvardhan Chopra (@hvcrealm)
-
-Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm)
-
-Licensed under MITNC-1.0. See [LICENSE](LICENSE).
+HTPL account sign-in is through HVCREALM only. The first htpl-auth
+Worker deployment is its workers.dev link in the HTPL Cloudflare
+account, not `auth.htpl.hvcrealm.com`, because `hvcrealm.com` is in a
+separate Cloudflare account. After deployment, set the exact Worker
+link in `ui/auth-config.js` as `window.HTPL_AUTH_BASE_URL`, or set the
+`HTPL_AUTH_BASE_URL` environment variable for the native shell. No
+Studio code rewrite is needed. Until the link is set, Studio shows
+sign-in as not connected yet and the local editor keeps working.
