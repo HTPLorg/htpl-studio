@@ -1,11 +1,11 @@
 # HTPL Studio 1.1.1
 
-The lightweight code editor and IDE made for HTPL. Write, organise and
+The code editor and IDE made for HTPL. Write, organise and
 run HTPL code in one place: workspace, file tree, editor with syntax
 highlighting and intelligent autocomplete from the HTPL language
 server, live errors, one-click Run, Build, Check, Test and Prove,
 built-in terminal, visual debugger, Git integration, gadget manager,
-project templates, live preview, Chronicle futures visualiser,
+project templates, live preview, a visualiser for Chronicle futures (declared possible futures that a program previews before committing to one),
 offline documentation and an interactive Learn system with 41 lessons
 (beginner, intermediate and expert): predict the output, fill in the
 blank, gradual hints, runnable exercises checked by real output,
@@ -79,32 +79,19 @@ anyway, only if the SHA-256 in SHA256SUMS.txt matches your download.
 
 ## Run on macOS
 
-Download `htpl-studio-1.1.1-macos-arm64.dmg`, open it and drag
-HTPL Studio.app into Applications. For arm64 Macs running macOS 11
-or newer. This build is ad-hoc signed only and not notarised, so
+The macOS build is for Apple Silicon (arm64) Macs only. Intel Macs
+are not supported. Download `htpl-studio-1.1.1-macos-arm64.dmg`,
+open it and drag HTPL Studio.app into Applications. For Apple
+Silicon Macs running macOS 11 or newer. This build is ad-hoc signed only and not notarised, so
 Gatekeeper will warn that the developer cannot be verified:
 right-click HTPL Studio.app, choose Open, then Open again, or use
 System Settings, Privacy and Security, Open Anyway on newer macOS.
 Only do this if the SHA-256 matches SHA256SUMS.txt.
 
-## Browser demo
-
-Open `ui/studio.html` through any static file server to try the
-interface with the sample workspace in memory. The demo is labelled
-as a demo, touches no real files, and simulates processes and
-language help. The native shell is the real product.
-
-## Updates
-
-Studio can read a `version.json` manifest and tell you when a newer
-version exists. It never downloads or installs an update silently.
-Set the manifest URL in Settings; `version.json` in this package is
-the manifest to publish.
-
 ## Honest limits
 
-- No DAP debugger adapter yet; debugging uses HTPL trace and journal
-  hooks inside Studio.
+- Debugging runs inside Studio using HTPL trace and journal hooks.
+  There is no external debugger adapter yet.
 - No extension API or remote development yet. Generate Comment is
   local rule based analysis, not an AI assistant.
 - The gadget manager shows the real registry catalogue, which is
@@ -114,13 +101,16 @@ the manifest to publish.
   sentences in Hindi mode. Hindi titles, notes, buttons, questions
   and feedback are shown in Hindi.
 
-## HTPL Auth address
+## Sign-in
 
-HTPL account sign-in is through HVCREALM only. The first htpl-auth
-Worker deployment is its workers.dev link in the HTPL Cloudflare
-account, not `auth.htpl.hvcrealm.com`, because `hvcrealm.com` is in a
-separate Cloudflare account. After deployment, set the exact Worker
-link in `ui/auth-config.js` as `window.HTPL_AUTH_BASE_URL`, or set the
-`HTPL_AUTH_BASE_URL` environment variable for the native shell. No
-Studio code rewrite is needed. Until the link is set, Studio shows
-sign-in as not connected yet and the local editor keeps working.
+Sign in with HVCREALM, the HTPL account service, to link your
+account for Learn progress and certificates. The local editor works
+without signing in. If sign-in is not connected in your build,
+Studio says so plainly and the editor keeps working.
+
+## Source code
+
+This repository is the public home for HTPL Studio downloads,
+release notes and licence information. HTPL Studio is proprietary
+software under the HTPL Studio License 1.0. Its source code is not
+available, and Studio is not open source and not source-available.
