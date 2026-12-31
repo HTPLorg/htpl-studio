@@ -11,6 +11,8 @@ offline documentation and an interactive Learn system with 41 lessons
 blank, gradual hints, runnable exercises checked by real output,
 search, resume and level projects tied to the six templates.
 
+<a href="https://www.producthunt.com/products/htpl?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-htpl" target="_blank" rel="noopener noreferrer"><img alt="HTPL - Write full-stack apps in one HTML-format file | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1393362&theme=neutral&t=1798705943547" /></a>
+
 Maintainer: Harshvardhan Chopra (@hvcrealm)
 Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm)
 Licence: HTPL Studio License 1.0. HTPL Studio is proprietary software, not open source and not source-available. See LICENSE. The HTPL programming language remains under MITNC-1.0.
